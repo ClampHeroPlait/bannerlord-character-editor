@@ -1,0 +1,15 @@
+bannerlord-character
+bannerlord-character-windows
+bannerlord-character-offline
+bannerlord-character-tool
+bannerlord
+mount-and-blade-2
+character-editor
+save-editor
+bannerlord-character-save-editor
+bannerlord-character-config-editor
+bannerlord-character-profile-manager
+bannerlord-character-editor
+bannerlord-character-editor-windows
+bannerlord-character-attribute-focus
+bannerlord-character-derived-stat

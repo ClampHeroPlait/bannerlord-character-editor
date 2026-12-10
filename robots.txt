@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://clampheroplait.github.io/bannerlord-character-editor/sitemap.xml
